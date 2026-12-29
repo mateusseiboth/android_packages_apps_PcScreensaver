@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="clock_padding">48dp</dimen>
+    <dimen name="clock_text_size">96sp</dimen>
+    <dimen name="date_text_size">24sp</dimen>
+    <dimen name="settings_padding">24dp</dimen>
+    <dimen name="settings_gap">8dp</dimen>
+    <dimen name="settings_section_gap">32dp</dimen>
+</resources>

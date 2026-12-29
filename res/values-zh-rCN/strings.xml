@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">屏幕保护程序</string>
+    <string name="screensaver_name">时钟和照片</string>
+    <string name="settings_title">时钟和照片</string>
+    <string name="photos_title">照片</string>
+    <string name="folder_none">未选择文件夹。仅显示时钟。</string>
+    <string name="folder_chosen">来自 %1$s 的照片</string>
+    <string name="choose_folder">选择文件夹</string>
+    <string name="clear_folder">仅显示时钟</string>
+    <string name="interval_title">照片切换间隔</string>
+    <string name="interval_10s">10 秒</string>
+    <string name="interval_30s">30 秒</string>
+    <string name="interval_1m">1 分钟</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screensaver</string>
+    <string name="screensaver_name">Clock and photos</string>
+    <string name="settings_title">Clock and photos</string>
+    <string name="photos_title">Photos</string>
+    <string name="folder_none">No folder chosen. Only the clock shows.</string>
+    <string name="folder_chosen">Photos from %1$s</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="clear_folder">Show only the clock</string>
+    <string name="interval_title">Change photo every</string>
+    <string name="interval_10s">10 seconds</string>
+    <string name="interval_30s">30 seconds</string>
+    <string name="interval_1m">1 minute</string>
+</resources>

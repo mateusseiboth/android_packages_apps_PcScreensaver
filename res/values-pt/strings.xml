@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Protetor de tela</string>
+    <string name="screensaver_name">Relógio e fotos</string>
+    <string name="settings_title">Relógio e fotos</string>
+    <string name="photos_title">Fotos</string>
+    <string name="folder_none">Nenhuma pasta escolhida. Só o relógio aparece.</string>
+    <string name="folder_chosen">Fotos de %1$s</string>
+    <string name="choose_folder">Escolher pasta</string>
+    <string name="clear_folder">Mostrar só o relógio</string>
+    <string name="interval_title">Trocar a foto a cada</string>
+    <string name="interval_10s">10 segundos</string>
+    <string name="interval_30s">30 segundos</string>
+    <string name="interval_1m">1 minuto</string>
+</resources>

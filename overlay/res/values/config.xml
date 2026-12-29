@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Settings.Secure.SCREENSAVER_DEFAULT_COMPONENT on first boot, and the screensaver chosen
+         until the person picks another one. -->
+    <string name="config_dreamsDefaultComponent" translatable="false">org.lineageos.pcscreensaver/org.lineageos.pcscreensaver.ScreensaverService</string>
+</resources>

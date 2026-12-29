@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A clock face over a landscape: the screensaver's clock and photos. 108dp adaptive icon layer. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/icon_foreground"
+        android:fillType="evenOdd"
+        android:pathData="M34,40h40a4,4 0,0 1,4 4v26a4,4 0,0 1,-4 4h-40a4,4 0,0 1,-4 -4v-26a4,4 0,0 1,4 -4zM34,66l12,-14 9,10 6,-6 13,10z" />
+    <path
+        android:fillColor="@color/icon_background"
+        android:pathData="M66,50m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:strokeColor="@color/icon_foreground"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M66,50m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0M66,47v3h2.5" />
+</vector>

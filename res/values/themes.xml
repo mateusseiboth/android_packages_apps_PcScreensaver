@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PcScreensaver" parent="@android:style/Theme.DeviceDefault.DayNight" />
+
+    <!-- White text with a soft shadow, readable over any photo. -->
+    <style name="ScreensaverText">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:shadowColor">#99000000</item>
+        <item name="android:shadowRadius">12</item>
+        <item name="android:shadowDy">2</item>
+    </style>
+
+    <color name="icon_background">#FF1F3A5F</color>
+    <color name="icon_foreground">#FFFFFFFF</color>
+</resources>

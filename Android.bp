@@ -1,0 +1,30 @@
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+
+// PcScreensaver: the PC's screensaver (a clock, and photos from a folder the person chooses).
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "PcScreensaver",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "current",
+    system_ext_specific: true,
+    optimize: {
+        optimize: true,
+        shrink_resources: true,
+    },
+}
+
+// Makes PcScreensaver the default screensaver (Settings.Secure.SCREENSAVER_DEFAULT_COMPONENT on
+// first boot), only when the app is in the build.
+runtime_resource_overlay {
+    name: "PcScreensaverFrameworkOverlay",
+    manifest: "overlay/AndroidManifest.xml",
+    resource_dirs: ["overlay/res"],
+    product_specific: true,
+}
