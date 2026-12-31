@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Заставка</string>
+    <string name="screensaver_name">Часы и фото</string>
+    <string name="settings_title">Часы и фото</string>
+    <string name="photos_title">Фотографии</string>
+    <string name="folder_none">Папка не выбрана. Показываются только часы.</string>
+    <string name="folder_chosen">Фото из папки %1$s</string>
+    <string name="choose_folder">Выбрать папку</string>
+    <string name="clear_folder">Показывать только часы</string>
+    <string name="interval_title">Менять фото каждые</string>
+    <string name="interval_10s">10 секунд</string>
+    <string name="interval_30s">30 секунд</string>
+    <string name="interval_1m">1 минуту</string>
+</resources>
