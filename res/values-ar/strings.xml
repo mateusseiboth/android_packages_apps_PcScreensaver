@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شاشة التوقف</string>
+    <string name="screensaver_name">الساعة والصور</string>
+    <string name="settings_title">الساعة والصور</string>
+    <string name="photos_title">الصور</string>
+    <string name="folder_none">لم يتم اختيار مجلد. ستظهر الساعة فقط.</string>
+    <string name="folder_chosen">صور من %1$s</string>
+    <string name="choose_folder">اختيار مجلد</string>
+    <string name="clear_folder">إظهار الساعة فقط</string>
+    <string name="interval_title">تغيير الصورة كل</string>
+    <string name="interval_10s">10 ثوانٍ</string>
+    <string name="interval_30s">30 ثانية</string>
+    <string name="interval_1m">دقيقة واحدة</string>
+</resources>
